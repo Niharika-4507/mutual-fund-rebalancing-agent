@@ -1,0 +1,7 @@
+# Core dependencies for the Mutual Fund Portfolio Overlap & Rebalancing Agent
+streamlit>=1.36.0
+pandas>=2.2.0
+plotly>=5.22.0
+
+# Testing
+pytest>=8.0.0

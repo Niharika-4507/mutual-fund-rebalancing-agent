@@ -1,0 +1,25 @@
+fund_id,fund_name,category,amc,stock_symbol,company_name,sector,weight_pct,as_of_date,data_source
+SIM_LC_01,Simulated Bluechip Large Cap Fund,Large Cap,Simulated AMC A,HDFCBANK,HDFC Bank Ltd,Financial Services,9.50,2026-11-30,SIMULATED_DATA
+SIM_LC_01,Simulated Bluechip Large Cap Fund,Large Cap,Simulated AMC A,ICICIBANK,ICICI Bank Ltd,Financial Services,8.20,2026-11-30,SIMULATED_DATA
+SIM_LC_01,Simulated Bluechip Large Cap Fund,Large Cap,Simulated AMC A,RELIANCE,Reliance Industries Ltd,Energy,8.00,2026-11-30,SIMULATED_DATA
+SIM_LC_01,Simulated Bluechip Large Cap Fund,Large Cap,Simulated AMC A,INFY,Infosys Ltd,Information Technology,6.80,2026-11-30,SIMULATED_DATA
+SIM_LC_01,Simulated Bluechip Large Cap Fund,Large Cap,Simulated AMC A,TCS,Tata Consultancy Services Ltd,Information Technology,6.10,2026-11-30,SIMULATED_DATA
+SIM_LC_01,Simulated Bluechip Large Cap Fund,Large Cap,Simulated AMC A,LT,Larsen & Toubro Ltd,Industrials,5.40,2026-11-30,SIMULATED_DATA
+SIM_FC_02,Simulated Horizon Flexi Cap Fund,Flexi Cap,Simulated AMC B,HDFCBANK,HDFC Bank Ltd,Financial Services,8.10,2026-11-30,SIMULATED_DATA
+SIM_FC_02,Simulated Horizon Flexi Cap Fund,Flexi Cap,Simulated AMC B,ICICIBANK,ICICI Bank Ltd,Financial Services,7.40,2026-11-30,SIMULATED_DATA
+SIM_FC_02,Simulated Horizon Flexi Cap Fund,Flexi Cap,Simulated AMC B,INFY,Infosys Ltd,Information Technology,6.20,2026-11-30,SIMULATED_DATA
+SIM_FC_02,Simulated Horizon Flexi Cap Fund,Flexi Cap,Simulated AMC B,BHARTIARTL,Bharti Airtel Ltd,Telecommunication,5.50,2026-11-30,SIMULATED_DATA
+SIM_FC_02,Simulated Horizon Flexi Cap Fund,Flexi Cap,Simulated AMC B,ITC,ITC Ltd,FMCG,4.90,2026-11-30,SIMULATED_DATA
+SIM_FC_02,Simulated Horizon Flexi Cap Fund,Flexi Cap,Simulated AMC B,SUNPHARMA,Sun Pharmaceutical Industries Ltd,Healthcare,4.40,2026-11-30,SIMULATED_DATA
+SIM_ELSS_03,Simulated TaxSaver ELSS Fund,ELSS,Simulated AMC C,RELIANCE,Reliance Industries Ltd,Energy,7.60,2026-11-30,SIMULATED_DATA
+SIM_ELSS_03,Simulated TaxSaver ELSS Fund,ELSS,Simulated AMC C,HDFCBANK,HDFC Bank Ltd,Financial Services,7.20,2026-11-30,SIMULATED_DATA
+SIM_ELSS_03,Simulated TaxSaver ELSS Fund,ELSS,Simulated AMC C,TCS,Tata Consultancy Services Ltd,Information Technology,5.80,2026-11-30,SIMULATED_DATA
+SIM_ELSS_03,Simulated TaxSaver ELSS Fund,ELSS,Simulated AMC C,AXISBANK,Axis Bank Ltd,Financial Services,5.10,2026-11-30,SIMULATED_DATA
+SIM_ELSS_03,Simulated TaxSaver ELSS Fund,ELSS,Simulated AMC C,MARUTI,Maruti Suzuki India Ltd,Automobile,4.60,2026-11-30,SIMULATED_DATA
+SIM_ELSS_03,Simulated TaxSaver ELSS Fund,ELSS,Simulated AMC C,HINDUNILVR,Hindustan Unilever Ltd,FMCG,4.10,2026-11-30,SIMULATED_DATA
+SIM_MC_04,Simulated Growth Mid Cap Fund,Mid Cap,Simulated AMC D,TRENT,Trent Ltd,Consumer Discretionary,5.20,2026-11-30,SIMULATED_DATA
+SIM_MC_04,Simulated Growth Mid Cap Fund,Mid Cap,Simulated AMC D,PERSISTENT,Persistent Systems Ltd,Information Technology,4.80,2026-11-30,SIMULATED_DATA
+SIM_MC_04,Simulated Growth Mid Cap Fund,Mid Cap,Simulated AMC D,MAXHEALTH,Max Healthcare Institute Ltd,Healthcare,4.50,2026-11-30,SIMULATED_DATA
+SIM_MC_04,Simulated Growth Mid Cap Fund,Mid Cap,Simulated AMC D,COFORGE,Coforge Ltd,Information Technology,4.10,2026-11-30,SIMULATED_DATA
+SIM_MC_04,Simulated Growth Mid Cap Fund,Mid Cap,Simulated AMC D,CUMMINSIND,Cummins India Ltd,Industrials,3.90,2026-11-30,SIMULATED_DATA
+SIM_MC_04,Simulated Growth Mid Cap Fund,Mid Cap,Simulated AMC D,FEDERALBNK,Federal Bank Ltd,Financial Services,3.70,2026-11-30,SIMULATED_DATA
